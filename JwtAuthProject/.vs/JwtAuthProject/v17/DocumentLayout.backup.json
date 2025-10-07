@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\asbjo\\OneDrive\\Skrivebord\\AuthService\\JwtAuthProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5E487EC5-6230-4AF0-B7F4-A1039378FEAD}|JwtAuthProject\\JwtAuthProject.csproj|c:\\users\\asbjo\\onedrive\\skrivebord\\authservice\\jwtauthproject\\jwtauthproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E487EC5-6230-4AF0-B7F4-A1039378FEAD}|JwtAuthProject\\JwtAuthProject.csproj|solutionrelative:jwtauthproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E487EC5-6230-4AF0-B7F4-A1039378FEAD}|JwtAuthProject\\JwtAuthProject.csproj|c:\\users\\asbjo\\onedrive\\skrivebord\\authservice\\jwtauthproject\\jwtauthproject\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E487EC5-6230-4AF0-B7F4-A1039378FEAD}|JwtAuthProject\\JwtAuthProject.csproj|solutionrelative:jwtauthproject\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E487EC5-6230-4AF0-B7F4-A1039378FEAD}|JwtAuthProject\\JwtAuthProject.csproj|c:\\users\\asbjo\\onedrive\\skrivebord\\authservice\\jwtauthproject\\jwtauthproject\\service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E487EC5-6230-4AF0-B7F4-A1039378FEAD}|JwtAuthProject\\JwtAuthProject.csproj|solutionrelative:jwtauthproject\\service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E487EC5-6230-4AF0-B7F4-A1039378FEAD}|JwtAuthProject\\JwtAuthProject.csproj|c:\\users\\asbjo\\onedrive\\skrivebord\\authservice\\jwtauthproject\\jwtauthproject\\service\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E487EC5-6230-4AF0-B7F4-A1039378FEAD}|JwtAuthProject\\JwtAuthProject.csproj|solutionrelative:jwtauthproject\\service\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\asbjo\\OneDrive\\Skrivebord\\AuthService\\JwtAuthProject\\JwtAuthProject\\Program.cs",
+              "RelativeDocumentMoniker": "JwtAuthProject\\Program.cs",
+              "ToolTip": "C:\\Users\\asbjo\\OneDrive\\Skrivebord\\AuthService\\JwtAuthProject\\JwtAuthProject\\Program.cs",
+              "RelativeToolTip": "JwtAuthProject\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:19:59.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\asbjo\\OneDrive\\Skrivebord\\AuthService\\JwtAuthProject\\JwtAuthProject\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "JwtAuthProject\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\asbjo\\OneDrive\\Skrivebord\\AuthService\\JwtAuthProject\\JwtAuthProject\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "JwtAuthProject\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwC8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:11:07.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\asbjo\\OneDrive\\Skrivebord\\AuthService\\JwtAuthProject\\JwtAuthProject\\Service\\AuthService.cs",
+              "RelativeDocumentMoniker": "JwtAuthProject\\Service\\AuthService.cs",
+              "ToolTip": "C:\\Users\\asbjo\\OneDrive\\Skrivebord\\AuthService\\JwtAuthProject\\JwtAuthProject\\Service\\AuthService.cs",
+              "RelativeToolTip": "JwtAuthProject\\Service\\AuthService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowC8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:08:07.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\asbjo\\OneDrive\\Skrivebord\\AuthService\\JwtAuthProject\\JwtAuthProject\\Service\\IAuthService.cs",
+              "RelativeDocumentMoniker": "JwtAuthProject\\Service\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\asbjo\\OneDrive\\Skrivebord\\AuthService\\JwtAuthProject\\JwtAuthProject\\Service\\IAuthService.cs",
+              "RelativeToolTip": "JwtAuthProject\\Service\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:07:41.298Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
